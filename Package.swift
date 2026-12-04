@@ -17,7 +17,7 @@ let package = Package(
         .package(url: "https://github.com/torusresearch/torus-utils-swift.git", from: "10.0.0"),
         .package(url: "https://github.com/auth0/JWTDecode.swift.git", from: "3.2.0"),
         // NB: jwt-kit may only be a test dependency or it will break cocoapods support
-        .package(url: "https://github.com/vapor/jwt-kit.git", from: "4.13.0"),
+        .package(url: "https://github.com/vapor/jwt-kit.git", from: "5.8.0"),
     ],
     targets: [
         .target(
